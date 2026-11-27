@@ -44,7 +44,7 @@ This project performs an **exploratory data analysis (EDA)** on a student mental
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,jupyter,pandas,numpy,matplotlib,git,github,vscode&theme=dark" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Tech stack icons" />
 
 <br/><br/>
 
@@ -65,8 +65,7 @@ This project performs an **exploratory data analysis (EDA)** on a student mental
 | **Visualization** | Matplotlib, Seaborn |
 | **Environment** | Jupyter Notebook |
 | **Version Control** | Git & GitHub |
-
-> 📝 *Adjust this table to match the exact libraries imported in your notebook.*
+| **Machine Learning** | SCikitLearn|
 
 ---
 
@@ -74,17 +73,14 @@ This project performs an **exploratory data analysis (EDA)** on a student mental
 
 The analysis uses `Student_Depression_Dataset.csv`, which contains survey-style records of students along with a depression indicator.
 
-Typical feature groups in this kind of dataset include:
 
 | Group | Examples |
 | --- | --- |
 | 👤 **Demographics** | Age, gender, city |
-| 🎓 **Academic** | CGPA, academic pressure, study satisfaction, degree |
-| 🛌 **Lifestyle** | Sleep duration, dietary habits, work/study hours |
-| 💸 **Personal & Social** | Financial stress, family history of mental illness |
+| 🎓 **Academic** | CGPA, Current_semester|
+| 🛌 **Lifestyle** | Sleep duration, Home_division, Health_condition  |
+| 💸 **Personal & Social** | Family_background, Marital_status, friend_circle, cost_without_study, Relationship_status,|
 | 🎯 **Target** | Depression (yes / no) |
-
-> 📝 *Please verify the column names against your CSV and update the table above if they differ.*
 
 ---
 
@@ -161,36 +157,16 @@ flowchart LR
 
 All generated charts are stored in the [`plots/`](./plots) directory.
 
-<!--
+
 Add your favorite plots here, for example:
 
 <p align="center">
-  <img src="plots/your-plot-name.png" width="45%" alt="Plot 1" />
-  <img src="plots/another-plot.png" width="45%" alt="Plot 2" />
+  <img src="plots/relation_vs_depression.png" width="25%" alt="Plot 1" />
+  <img src="plots/age_vs_costOfStudy.png" width="25%" alt="Plot 2" />
+  <img src="plots/background_vs_cgpa.png" width="25%" alt="Plot 2" />
+  <img src="plots/gender_vs_depression.png" width="25%" alt="Plot 2" />
 </p>
--->
 
----
-
-## 🔑 Key Findings
-
-> Add your main takeaways here once finalized, for example:
->
-> - Which factors show the strongest association with depression
-> - How sleep, academic pressure, and financial stress compare
-> - Differences across age groups or gender
-
----
-
-## 🔮 Future Improvements
-
-- [ ] Build machine-learning models (Logistic Regression, Random Forest, XGBoost) to predict depression
-- [ ] Add feature-importance analysis
-- [ ] Create an interactive dashboard (Streamlit / Plotly Dash)
-- [ ] Add a `requirements.txt` for reproducibility
-- [ ] Expand the dataset with more diverse student records
-
----
 
 ## 🤝 Contributing
 
