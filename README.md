@@ -162,7 +162,7 @@ Add your favorite plots here, for example:
 
 <p align="center">
   <img src="plots/relation_vs_depression.png" width="25%" alt="Plot 1" />
-  <img src="plots/age_vs_costOfStudy.png" width="25%" alt="Plot 2" />
+  <img src="plots/correlation.png" width="25%" alt="Plot 2" />
   <img src="plots/background_vs_cgpa.png" width="25%" alt="Plot 2" />
   <img src="plots/gender_vs_depression.png" width="25%" alt="Plot 2" />
 </p>
