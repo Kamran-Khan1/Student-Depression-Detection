@@ -164,7 +164,7 @@ Add your favorite plots here, for example:
   <img src="plots/relation_vs_depression.png" width="25%" alt="Plot 1" />
   <img src="plots/correlation.png" width="25%" alt="Plot 2" />
   <img src="plots/background_vs_cgpa.png" width="25%" alt="Plot 2" />
-  <img src="final_scoring_metrics.png" width="25%" alt="Plot 2" />
+  <img src="plots/final_scoring_metrics.png" width="25%" alt="Plot 2" />
 </p>
 
 
